@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>ChatGPT DOM Reducer</title>
+  <style>
+    body {
+      width: 220px;
+      margin: 0;
+      padding: 16px;
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #111111;
+    }
+
+    h1 {
+      font-size: 16px;
+      margin: 0 0 12px 0;
+    }
+
+    .status {
+      margin-top: 10px;
+      font-size: 13px;
+      color: #444;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 14px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #111;
+      color: white;
+    }
+
+    button.off {
+      background: #999;
+    }
+  </style>
+</head>
+<body>
+  <h1>ChatGPT DOM Reducer</h1>
+
+  <button id="toggleBtn">加载中...</button>
+  <button id="restoreBtn" style="margin-top:10px; background:#2563eb;">恢复全部消息</button>
+
+  <div style="margin-top: 14px;">
+    <label for="replaceDistanceInput" style="display:block; font-size:13px; margin-bottom:6px;">
+      替换距离（屏）
+    </label>
+    <input
+      id="replaceDistanceInput"
+      type="number"
+      min="0.5"
+      max="5"
+      step="0.1"
+      style="width:100%; box-sizing:border-box; padding:8px; font-size:14px;"
+    />
+    <button id="saveSettingsBtn" style="margin-top:10px; background:#059669;">
+      保存参数
+    </button>
+  </div>
+
+  <div class="status" id="statusText">正在读取状态...</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
